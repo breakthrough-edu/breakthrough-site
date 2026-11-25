@@ -1,90 +1,8 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-11-06T04:24:05Z",
+ "generatedAt": "2026-11-25T04:39:43Z",
  "source": "https://project-breakthrough.com.my/",
  "events": [
-  {
-   "id": "2bi-cohort-04",
-   "kind": "intensive",
-   "product": "2nd Brain Intensive",
-   "edition": "Cohort 04",
-   "editionLabel": "Cohort",
-   "editionNumber": "04",
-   "start": "2026-11-07",
-   "end": "2026-11-08",
-   "days": [
-    "7",
-    "8"
-   ],
-   "through": "至",
-   "month": "11月",
-   "weekdays": "SAT + SUN",
-   "time": null,
-   "dateLine": "11月7至8日 · SAT + SUN",
-   "stamp": "Included in Circle",
-   "paragraph": "你怎么做生意的那套东西, 现在只有你脑袋里有。加入 Breakthrough Circle 先上这两天, 我们一起搭起一个认得你、照你的方法替你做事的 2nd Brain, 之后你回去接着 build, 每个月带着手上在做的东西回来 Build Day。",
-   "cta": {
-    "label": "JOIN →",
-    "href": "https://join.project-breakthrough.com.my/2nd-brain-intensive"
-   },
-   "logo": "https://project-breakthrough.com.my/assets/logos/2nd-brain-intensive-ink.svg",
-   "tapeIndex": "0018",
-   "onSheet": true
-  },
-  {
-   "id": "build-day-05",
-   "kind": "buildday",
-   "product": "Build Day",
-   "edition": "No. 05",
-   "editionLabel": "No.",
-   "editionNumber": "05",
-   "start": "2026-11-14",
-   "end": "2026-11-14",
-   "days": [
-    "14"
-   ],
-   "through": "至",
-   "month": "11月",
-   "weekdays": "SAT",
-   "time": "10AM to 7PM",
-   "dateLine": "11月14日 · SAT · 10AM to 7PM",
-   "stamp": "Members only",
-   "paragraph": "带着生意上一个卡住的地方来。一整天, 用 AI 亲手 build 一套解决它的系统; 不是上课, 是做出来。",
-   "cta": {
-    "label": "WHATSAPP US →",
-    "href": "https://wa.me/60167226505?text=Hi%20CT%21%20I%27d%20like%20to%20join%20the%20upcoming%20Build%20Day."
-   },
-   "logo": "https://project-breakthrough.com.my/assets/logos/breakthrough-build-day-ink.svg",
-   "tapeIndex": "0019",
-   "onSheet": true
-  },
-  {
-   "id": "vol07",
-   "kind": "live",
-   "product": "Breakthrough Live",
-   "edition": "Vol 07",
-   "editionLabel": "Vol",
-   "editionNumber": "07",
-   "start": "2026-11-21",
-   "end": "2026-11-21",
-   "days": [
-    "21"
-   ],
-   "through": "至",
-   "month": "11月",
-   "weekdays": "SAT",
-   "time": "1:30 PM",
-   "dateLine": "11月21日 · SAT · 1:30 PM",
-   "stamp": "Free meetup",
-   "paragraph": "同一个月的第二场, 换成周末下午。一样是现场 build, 走不开平日晚上的就来这一场。",
-   "cta": {
-    "label": "RSVP →",
-    "href": "https://join.project-breakthrough.com.my/breakthrough-live"
-   },
-   "logo": "https://project-breakthrough.com.my/assets/logos/breakthrough-live-ink.svg",
-   "tapeIndex": "0020",
-   "onSheet": true
-  },
   {
    "id": "2bi-cohort-05",
    "kind": "intensive",
@@ -111,7 +29,7 @@
    },
    "logo": "https://project-breakthrough.com.my/assets/logos/2nd-brain-intensive-ink.svg",
    "tapeIndex": "0021",
-   "onSheet": false
+   "onSheet": true
   },
   {
    "id": "vol08",
@@ -193,7 +111,7 @@
    },
    "logo": "https://project-breakthrough.com.my/assets/logos/breakthrough-live-ink.svg",
    "tapeIndex": "0024",
-   "onSheet": false
+   "onSheet": true
   },
   {
    "id": "build-day-06",
@@ -220,7 +138,7 @@
    },
    "logo": "https://project-breakthrough.com.my/assets/logos/breakthrough-build-day-ink.svg",
    "tapeIndex": "0025",
-   "onSheet": false
+   "onSheet": true
   },
   {
    "id": "2bi-cohort-07",
