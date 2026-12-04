@@ -34,6 +34,189 @@
  },
  "records": [
   {
+   "key": "2bi-cohort-05",
+   "line": "2bi",
+   "lockup": "2nd-brain-intensive",
+   "name": "2nd Brain Intensive",
+   "stamp": "Built",
+   "copy": "2bi",
+   "edition": "Cohort 05",
+   "start": "2026-11-28",
+   "end": "2026-11-29",
+   "photos": [
+    {
+     "src": "2bi-cohort-05-lead.jpg",
+     "w": 1600,
+     "h": 1200,
+     "orig": "2BI/2026-11-cohort-05/photos/2026-11-29 Day 2/IMG_9263.HEIC",
+     "group": true
+    },
+    {
+     "src": "2bi-cohort-05-01.jpg",
+     "w": 640,
+     "h": 960,
+     "orig": "2BI/2026-11-cohort-05/photos/2026-11-28 Day 1/631A6760.JPG"
+    },
+    {
+     "src": "2bi-cohort-05-02.jpg",
+     "w": 960,
+     "h": 640,
+     "orig": "2BI/2026-11-cohort-05/photos/2026-11-28 Day 1/631A6788.JPG"
+    },
+    {
+     "src": "2bi-cohort-05-03.jpg",
+     "w": 960,
+     "h": 640,
+     "orig": "2BI/2026-11-cohort-05/photos/2026-11-28 Day 1/631A6810.JPG"
+    },
+    {
+     "src": "2bi-cohort-05-04.jpg",
+     "w": 960,
+     "h": 640,
+     "orig": "2BI/2026-11-cohort-05/photos/2026-11-28 Day 1/631A6809.JPG"
+    },
+    {
+     "src": "2bi-cohort-05-05.jpg",
+     "w": 960,
+     "h": 640,
+     "orig": "2BI/2026-11-cohort-05/photos/2026-11-28 Day 1/631A6832.JPG"
+    },
+    {
+     "src": "2bi-cohort-05-06.jpg",
+     "w": 640,
+     "h": 960,
+     "orig": "2BI/2026-11-cohort-05/photos/2026-11-28 Day 1/631A6835.JPG"
+    },
+    {
+     "src": "2bi-cohort-05-07.jpg",
+     "w": 640,
+     "h": 960,
+     "orig": "2BI/2026-11-cohort-05/photos/2026-11-28 Day 1/631A6842.JPG"
+    },
+    {
+     "src": "2bi-cohort-05-08.jpg",
+     "w": 640,
+     "h": 960,
+     "orig": "2BI/2026-11-cohort-05/photos/2026-11-28 Day 1/631A6844.JPG"
+    },
+    {
+     "src": "2bi-cohort-05-09.jpg",
+     "w": 640,
+     "h": 960,
+     "orig": "2BI/2026-11-cohort-05/photos/2026-11-28 Day 1/631A6845.JPG"
+    },
+    {
+     "src": "2bi-cohort-05-10.jpg",
+     "w": 960,
+     "h": 640,
+     "orig": "2BI/2026-11-cohort-05/photos/2026-11-28 Day 1/631A6851.JPG"
+    },
+    {
+     "src": "2bi-cohort-05-11.jpg",
+     "w": 640,
+     "h": 960,
+     "orig": "2BI/2026-11-cohort-05/photos/2026-11-28 Day 1/631A6862.JPG"
+    },
+    {
+     "src": "2bi-cohort-05-12.jpg",
+     "w": 960,
+     "h": 640,
+     "orig": "2BI/2026-11-cohort-05/photos/2026-11-28 Day 1/631A6876.JPG"
+    },
+    {
+     "src": "2bi-cohort-05-13.jpg",
+     "w": 960,
+     "h": 640,
+     "orig": "2BI/2026-11-cohort-05/photos/2026-11-28 Day 1/631A6878.JPG"
+    },
+    {
+     "src": "2bi-cohort-05-14.jpg",
+     "w": 640,
+     "h": 960,
+     "orig": "2BI/2026-11-cohort-05/photos/2026-11-28 Day 1/631A6887.JPG"
+    },
+    {
+     "src": "2bi-cohort-05-15.jpg",
+     "w": 960,
+     "h": 640,
+     "orig": "2BI/2026-11-cohort-05/photos/2026-11-28 Day 1/631A6891.JPG"
+    },
+    {
+     "src": "2bi-cohort-05-16.jpg",
+     "w": 960,
+     "h": 640,
+     "orig": "2BI/2026-11-cohort-05/photos/2026-11-28 Day 1/631A6903.JPG"
+    },
+    {
+     "src": "2bi-cohort-05-17.jpg",
+     "w": 960,
+     "h": 640,
+     "orig": "2BI/2026-11-cohort-05/photos/2026-11-28 Day 1/631A6912.JPG"
+    },
+    {
+     "src": "2bi-cohort-05-18.jpg",
+     "w": 960,
+     "h": 640,
+     "orig": "2BI/2026-11-cohort-05/photos/2026-11-28 Day 1/631A6932.JPG",
+     "group": true
+    },
+    {
+     "src": "2bi-cohort-05-19.jpg",
+     "w": 960,
+     "h": 640,
+     "orig": "2BI/2026-11-cohort-05/photos/2026-11-29 Day 2/631A7004.JPG"
+    },
+    {
+     "src": "2bi-cohort-05-20.jpg",
+     "w": 640,
+     "h": 960,
+     "orig": "2BI/2026-11-cohort-05/photos/2026-11-29 Day 2/631A7029.JPG"
+    },
+    {
+     "src": "2bi-cohort-05-21.jpg",
+     "w": 640,
+     "h": 960,
+     "orig": "2BI/2026-11-cohort-05/photos/2026-11-29 Day 2/631A7034.JPG"
+    },
+    {
+     "src": "2bi-cohort-05-22.jpg",
+     "w": 640,
+     "h": 960,
+     "orig": "2BI/2026-11-cohort-05/photos/2026-11-29 Day 2/631A7038.JPG"
+    },
+    {
+     "src": "2bi-cohort-05-23.jpg",
+     "w": 640,
+     "h": 960,
+     "orig": "2BI/2026-11-cohort-05/photos/2026-11-29 Day 2/631A7051.JPG"
+    },
+    {
+     "src": "2bi-cohort-05-24.jpg",
+     "w": 640,
+     "h": 960,
+     "orig": "2BI/2026-11-cohort-05/photos/2026-11-29 Day 2/631A7059.JPG"
+    },
+    {
+     "src": "2bi-cohort-05-25.jpg",
+     "w": 640,
+     "h": 960,
+     "orig": "2BI/2026-11-cohort-05/photos/2026-11-29 Day 2/631A7078.JPG"
+    },
+    {
+     "src": "2bi-cohort-05-26.jpg",
+     "w": 960,
+     "h": 640,
+     "orig": "2BI/2026-11-cohort-05/photos/2026-11-29 Day 2/631A7109.JPG"
+    },
+    {
+     "src": "2bi-cohort-05-27.jpg",
+     "w": 640,
+     "h": 960,
+     "orig": "2BI/2026-11-cohort-05/photos/2026-11-29 Day 2/631A7128.JPG"
+    }
+   ]
+  },
+  {
    "key": "2bi-cohort-04",
    "line": "2bi",
    "lockup": "2nd-brain-intensive",
