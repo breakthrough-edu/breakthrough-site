@@ -63,6 +63,16 @@ python3 build/event-photos.py add <夹>/picker.manifest.json --ids <逗号分隔
 - ⛔ 别再发成单一 HTML (照片全部 base64 内嵌在页里): 2026-11-10 Live 06 那样发, 程序不跑, 页面停在「读取中」一张照片都没有。`pick` 从那天之后就写成上面那个夹 (`--out` 给 `.html` 结尾也照样写夹, 结尾的 `.html` 会被去掉)。页面的程序住 `build/picker.app.js`, 版面住 `build/picker.tpl.html`。
 - 站主点完就推, 不再先给他看 (点选就是批准); 只有特别活动有新文案时例外。`add` 不覆盖任何已有的档, 同一张原档不会上两次。
 
+## 个人名片页 `/jiawei/` (2026-12-04 起)
+
+站主的个人介绍页, 他 AI passport 的 NFC 晶片写的就是 `https://project-breakthrough.com.my/jiawei/`, 所以这个网址不准改、不准搬。
+
+- **手写的, 不经 build**: `jiawei/index.html` 不是 `build.py` 生的, build 不读它也不覆盖它; 末尾那串连结与照片检查也不包括它。改它就直接改这个档, 用本机 `http.server` 开 `/jiawei/` 看过再推。
+- **照片与 logo 全在 `jiawei/assets/`** (品牌 logo 在 `jiawei/assets/logos/`, 原档与出处记录在 Drive 资产库 `Breakthrough-EDU/website/jiawei-card-2026-12-04/logos-raw/`); 首屏人像是 AI 处理过的版本, 原图与其他选项在同一夹的 `portrait-ai/`。wordmark 与 favicon 借站上的 `assets/logos/`。
+- **Save my contact** 下载的是 `jiawei/jiawei.vcf`; 电话或 email 改了, 页面按钮与这个档两处一起改。
+- **下一场 Live 那一条** 浏览器自己读站根的 `upcoming.json` (跟首页卡片同一份), 不用手改; 没有排定的 Live 就整条不出现。
+- 改字前先读 vault 官网项目的 SOT 与 handoff: 这一页的文案与照片是站主一项一项拍板的。
+
 ## 改日期
 
 页上所有日期 (胶带 · 三张卡的日期与届次 · 各行「下一场」· Rev 章) 都从 **`build/events.json`** 生, 而它的 `upcoming` 段是 **`build/sync-events.py`** 从 vault 的活动正本 (Event Prep skill 的 `overrides.json` → 各活动 brief 的 `started` / `due`) 刷出来的, 不手打。活动日期定了或改了, 从站根跑:

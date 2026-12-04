@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#151513">
+<title>Jia Wei · Project Breakthrough</title>
+<meta name="description" content="Jia Wei. Video production since 2014, brand strategy, and now helping Malaysian businesses build their own AI 2nd Brain.">
+<link rel="icon" type="image/svg+xml" href="../assets/logos/b-mark.svg">
+<meta property="og:title" content="Jia Wei · Project Breakthrough">
+<meta property="og:description" content="I help Malaysian businesses build their own AI 2nd Brain.">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://project-breakthrough.com.my/jiawei/">
+<meta property="og:image" content="https://project-breakthrough.com.my/jiawei/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap">
+<style>
+/* v2 (JW 2026-12-04): fewer words, more picture. A stranger gets it in one look: who, the path, the proof. No jargon. */
+:root{
+  --black:#151513;--paper:#f0eee8;--card:#faf8f3;--ink:#2a2a28;--orange:#FF6600;
+  --mute-d:#a3a198;--mute-p:#6a6a64;--line-d:#2b2b28;--soft:rgba(42,42,40,.25);
+  --tape:rgba(219,207,172,.94);
+  --disp:"Archivo Black","Arial Black",sans-serif;
+  --body:"Inter Tight","Helvetica Neue",Arial,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,monospace;
+}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--black)}
+body{margin:0;background:var(--black);color:var(--paper);font-family:var(--body);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,p,ol,ul,figure{margin:0}
+a{color:inherit}
+img{display:block;max-width:100%}
+.col{max-width:520px;margin:0 auto;padding:0 18px}
+.tape{position:absolute;height:22px;width:92px;background:var(--tape);transform:rotate(var(--tr,-4deg));clip-path:polygon(0 10%,2% 0,98% 3%,100% 14%,99% 92%,97% 100%,3% 97%,1% 86%);z-index:3}
+.stamp{display:inline-block;font-family:var(--mono);font-weight:700;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--orange);border:2.5px solid var(--orange);padding:7px 10px 6px;white-space:nowrap}
+
+/* top bar */
+.bar{display:flex;align-items:center;justify-content:space-between;padding:20px 0 0}
+.bar img{width:96px;height:auto}
+.bar a{font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--mute-d);text-decoration:none}
+
+/* hero: the photo is the picture, the name sits on it */
+.hero{position:relative;margin-top:22px}
+.photo{position:relative;aspect-ratio:4/5;background:repeating-linear-gradient(45deg,#232320 0 10px,#1d1d1a 10px 20px);border:1px solid var(--line-d);display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:11px;letter-spacing:.18em;color:var(--mute-d);text-transform:uppercase}
+.photo .pic{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.photo::after{content:"";position:absolute;inset:auto 0 0 0;height:55%;background:linear-gradient(transparent,rgba(21,21,19,.92))}
+.hero .stampw{position:absolute;top:16px;right:14px;transform:rotate(-8deg)}
+.hero .stamp{background:rgba(21,21,19,.35)}
+.name{position:absolute;left:16px;bottom:14px;z-index:2;font-family:var(--disp);font-size:clamp(64px,21vw,104px);line-height:.82;letter-spacing:-.04em;text-transform:uppercase;color:var(--paper)}
+.name em{font-style:normal;color:var(--orange)}
+.say{margin-top:20px;font-weight:700;font-size:clamp(23px,6.4vw,29px);line-height:1.18;letter-spacing:-.02em;text-wrap:balance}
+.say .hl{background:var(--orange);color:var(--black);padding:0 .18em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.say-sub{margin-top:8px;color:var(--mute-d);font-size:16px}
+.roles{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.roles span{border:1px solid var(--line-d);padding:8px 11px;font-size:13.5px;line-height:1.2}
+.roles b{font-weight:700}
+
+/* actions */
+.acts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+.btn{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:54px;padding:0 18px;font-weight:700;font-size:16px;text-decoration:none;border:1px solid var(--paper);color:var(--paper);line-height:1}
+.btn .ar{font-family:var(--mono);color:var(--orange);font-weight:400}
+.btn.main{grid-column:1/-1;min-height:64px;background:var(--orange);border-color:var(--orange);color:var(--black);font-size:18px}
+.btn.main .ar{color:var(--black);font-size:22px}
+
+/* section heads: plain words, big */
+.h{font-family:var(--disp);font-size:clamp(28px,8vw,38px);line-height:1;letter-spacing:-.03em;text-transform:uppercase;margin:64px 0 18px}
+.h em{font-style:normal;color:var(--orange)}
+
+/* the path: three years, three pictures */
+.path{position:relative;display:grid;gap:12px;padding:0;list-style:none}
+.path::before{content:"";position:absolute;left:39px;top:40px;bottom:40px;width:2px;background:repeating-linear-gradient(var(--orange) 0 6px,transparent 6px 12px)}
+.step{position:relative;display:grid;grid-template-columns:80px 1fr;gap:14px;align-items:center;background:var(--card);color:var(--ink);padding:14px 16px 14px 0}
+.step:nth-child(1){transform:rotate(-.6deg)}.step:nth-child(2){transform:rotate(.5deg)}.step:nth-child(3){transform:rotate(-.4deg)}
+.ic{justify-self:center;width:56px;height:56px;border-radius:50%;background:var(--ink);display:flex;align-items:center;justify-content:center;position:relative;z-index:1}
+.step.now .ic{background:var(--orange)}
+.ic svg{width:28px;height:28px;stroke:var(--paper);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.step.now .ic svg{stroke:var(--black)}
+.yr{font-family:var(--disp);font-size:34px;line-height:.9;letter-spacing:-.03em}
+.step.now .yr{color:var(--orange)}
+.step p{font-size:16px;font-weight:600;line-height:1.3;margin-top:4px}
+
+/* Kaloz: logos do the talking */
+.lead{font-size:17px;color:var(--mute-d);margin:-6px 0 18px}
+.lead b{color:var(--paper)}
+.logos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.logos div{aspect-ratio:3/2;background:#fff;display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:var(--mute-p);text-transform:uppercase;padding:6px}
+.logos img{max-width:82%;max-height:58%;width:auto;height:auto;object-fit:contain}
+.logos b{font-family:var(--disp);font-weight:400;color:var(--ink);font-size:15px;line-height:1.05;letter-spacing:-.01em;text-transform:none}
+.logos .w2{font-family:"PingFang SC","Noto Sans CJK SC",sans-serif;font-weight:800;font-size:22px}
+.logos .w4{font-size:22px;letter-spacing:.08em}
+.crown{display:flex;align-items:center;gap:10px;margin-top:14px;font-family:var(--mono);font-size:11px;letter-spacing:.12em;color:var(--mute-d);text-transform:uppercase}
+.crown svg{width:22px;height:22px;stroke:var(--orange);fill:none;stroke-width:1.8;stroke-linejoin:round}
+
+/* Breakthrough: the room */
+.room{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.room figure{position:relative;overflow:hidden;background:#222}
+.room img{width:100%;height:100%;object-fit:cover;aspect-ratio:1/1}
+.room .w{grid-column:1/-1}
+.room .w img{aspect-ratio:16/9}
+.room img.lk{position:absolute;z-index:2;height:auto;aspect-ratio:auto;object-fit:contain;filter:drop-shadow(0 2px 10px rgba(0,0,0,.65))}
+.room .lk-top{top:3%;left:50%;transform:translateX(-50%);width:24%}
+.room figure:not(.w) .lk-top{width:32%;top:2%}
+.room .lk-bl{left:8px;bottom:8px;width:56%}
+.room .sh::after{content:"";position:absolute;inset:auto 0 0 0;height:45%;background:linear-gradient(transparent,rgba(21,21,19,.55));z-index:1}
+.room .tg::after{content:"";position:absolute;inset:0 0 auto 0;height:58%;background:linear-gradient(rgba(21,21,19,.82),rgba(21,21,19,.45) 55%,transparent);z-index:1}
+.room figcaption{position:absolute;left:8px;bottom:8px;background:var(--paper);color:var(--ink);font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;padding:5px 8px}
+
+/* next meetup: one slim strip */
+.next[hidden]{display:none}
+.next{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:14px;background:var(--card);color:var(--ink);padding:14px 16px;text-decoration:none}
+.next b{display:block;font-size:16px}
+.next span{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--mute-p);margin-top:3px;text-transform:uppercase}
+.next i{font-style:normal;font-family:var(--mono);font-weight:700;font-size:12px;letter-spacing:.12em;background:var(--ink);color:var(--paper);padding:10px 12px;white-space:nowrap}
+
+/* links + foot */
+.links{display:flex;gap:8px;margin-top:56px}
+.links a{flex:1;display:flex;flex-direction:column;align-items:center;gap:8px;padding:14px 4px;border:1px solid var(--line-d);text-decoration:none;font-size:12px;color:var(--mute-d)}
+.links svg{width:22px;height:22px;stroke:var(--paper);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.foot{padding:48px 0 40px;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute-d)}
+</style>
+</head>
+<body>
+<main class="col">
+
+  <div class="bar"><img src="../assets/logos/wordmark.png" alt="Breakthrough"><a href="https://project-breakthrough.com.my/">project-breakthrough.com.my</a></div>
+
+  <section class="hero">
+    <div class="photo"><img class="pic" src="assets/jiawei-rebel.jpg" alt="Jia Wei">
+      <h1 class="name">Jia<br><em>Wei</em></h1>
+    </div>
+    <p class="say">I help Malaysian businesses build their own <span class="hl">AI 2nd Brain.</span></p>
+    <p class="say-sub">An AI that knows how your business runs.</p>
+    <div class="roles">
+      <span><b>Initiator</b> · Project Breakthrough</span>
+      <span><b>Creative Strategy Director</b> · Kaloz</span>
+    </div>
+  </section>
+
+  <div class="acts">
+    <a class="btn main" href="jiawei.vcf">Save my contact <span class="ar">+</span></a>
+    <a class="btn" href="https://wa.me/60129427328?text=Hi%20Jia%20Wei%2C%20we%20just%20met%21">WhatsApp <span class="ar">→</span></a>
+    <a class="btn" href="mailto:jiawei@kalozproduction.com">Email <span class="ar">→</span></a>
+  </div>
+
+  <h2 class="h">The <em>path</em></h2>
+  <ol class="path">
+    <li class="step"><span class="ic"><svg viewBox="0 0 24 24"><rect x="2.5" y="6.5" width="13" height="11" rx="1.5"/><path d="M15.5 10.5l6-3.5v10l-6-3.5"/></svg></span><div><div class="yr">2014</div><p>Video production · Marketing agency · Brand agency</p></div></li>
+    <li class="step"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></svg></span><div><div class="yr">2024</div><p>Teaching brand strategy</p></div></li>
+    <li class="step now"><span class="ic"><svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5"/><path d="M9 2.5v3.5M15 2.5v3.5M9 18v3.5M15 18v3.5M2.5 9h3.5M2.5 15h3.5M18 9h3.5M18 15h3.5"/></svg></span><div><div class="yr">Now</div><p>AI for Malaysian businesses</p></div></li>
+  </ol>
+
+  <h2 class="h">Brands we <em>serve</em></h2>
+  <p class="lead">At <b>Kaloz</b>, we help brands become <b>category kings.</b></p>
+  <div class="logos">
+    <div><img src="assets/logos/npg.png" alt="NPG Group"></div><div><img src="assets/logos/jinyeye.png" alt="Jin Ye Ye 金爷爷"></div><div><img src="assets/logos/himalaya-sports.svg" alt="Himalaya Sports"></div><div><img src="assets/logos/kara.svg" alt="KARA"></div><div><img src="assets/logos/familymart.svg" alt="FamilyMart"></div><div><img src="assets/logos/mobile-legends.png" alt="Mobile Legends: Bang Bang"></div>
+  </div>
+  <div class="crown"><svg viewBox="0 0 24 24"><path d="M3 18h18l-1.5-10-4.5 4-3-6-3 6-4.5-4z"/></svg>And many more · 10+ years</div>
+
+  <h2 class="h">In the <em>room</em></h2>
+  <p class="lead">Every month, business owners sit down with us and <b>build their AI system on the spot.</b></p>
+  <div class="room">
+    <figure class="w"><img src="assets/2bi-group-c05.jpg" alt="2nd Brain Intensive Cohort 05 class photo"><img class="lk lk-top" src="assets/2nd-brain-intensive-paper.svg" alt="2nd Brain Intensive"></figure>
+    <figure><img src="assets/2bi-group-c04.jpg" alt="2nd Brain Intensive Cohort 04 class photo"></figure>
+    <figure class="tg"><img src="assets/live-vol01-crowd.jpg" alt="Breakthrough Live Vol 01, the full room"><img class="lk lk-top" src="assets/breakthrough-live-paper.svg" alt="Breakthrough Live"></figure>
+    <figure class="w t"><img src="assets/live-vol06-teaching.jpg" alt="Jia Wei teaching a full room at Breakthrough Live"></figure>
+  </div>
+  <a class="next" id="next" href="https://join.project-breakthrough.com.my/breakthrough-live" hidden><div><b>Come to the next one</b><span id="next-when"></span></div><i>RSVP →</i></a>
+
+  <nav class="links" aria-label="Elsewhere">
+    <a href="https://www.instagram.com/jiawei_strategist/"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6"/></svg>Instagram</a>
+    <a href="https://www.facebook.com/jiaweistrategist"><svg viewBox="0 0 24 24"><path d="M14 8h2.5V4.5H14c-2.2 0-4 1.8-4 4V11H7.5v3.5H10V21h3.5v-6.5H16l.5-3.5h-3V8.5c0-.3.2-.5.5-.5z"/></svg>Facebook</a>
+    <a href="https://www.youtube.com/@BreakthroughRoundtable"><svg viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="3.5"/><path d="M10 9.5v5l4.5-2.5z"/></svg>YouTube</a>
+    <a href="https://project-breakthrough.com.my/"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>Website</a>
+  </nav>
+
+  <footer class="foot">Project Breakthrough · Malaysia</footer>
+</main>
+<script>
+{
+  /* the next Breakthrough Live, read from the site's own event feed (the same one the homepage cards come from); no event ahead, no strip */
+  const pad = n => String(n).padStart(2, '0');
+  const t = new Date(), today = `${t.getFullYear()}-${pad(t.getMonth() + 1)}-${pad(t.getDate())}`;
+  const WD = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'], MO = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  fetch('../upcoming.json', {cache: 'no-cache'}).then(r => r.json()).then(feed => {
+    const e = (feed.events || []).filter(x => x.kind === 'live' && x.end >= today).sort((a, b) => a.start < b.start ? -1 : 1)[0];
+    if (!e) return;
+    const [y, m, d] = e.start.split('-').map(Number), day = new Date(y, m - 1, d);
+    const bits = [`${WD[day.getDay()]} ${d} ${MO[m - 1]}`];
+    if (e.time) bits.push(e.time);
+    if (/free/i.test(e.stamp || '')) bits.push('Free');
+    document.getElementById('next-when').textContent = bits.join(' · ');
+    const a = document.getElementById('next');
+    if (e.cta && /^https:\/\//.test(e.cta.href)) a.href = e.cta.href;
+    a.hidden = false;
+  }).catch(() => {});
+}
+</script>
+</body>
+</html>
