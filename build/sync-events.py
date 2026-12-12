@@ -61,7 +61,8 @@ for ev in ov['events']:
     if not re.match(r'\d{4}-\d{2}-\d{2}$', start):
         sys.exit(f'{ev["id"]}: no started/due date in {ev["brief"]}')
     upcoming.append(dict(id=ev['id'], kind=kind, edition=edition(ev), start=start, end=due or start,
-                         time=ev.get('time', ''), link=ev['link']))
+                         time=ev.get('time', ''), link=ev['link'],
+                         **({'full': True} if ev.get('full') else {})))   # full: no seats left, the site's sheet skips to the next one
 upcoming.sort(key=lambda e: e['start'])
 
 old = json.load(open(EVENTS, encoding='utf-8')) if os.path.exists(EVENTS) else {'history': []}

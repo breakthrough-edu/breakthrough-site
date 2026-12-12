@@ -187,7 +187,8 @@ NOW = EV['now']
 UPCOMING = [e for e in EV['upcoming'] if e['end'] >= NOW]          # still ahead of the cursor
 NEXT = {}                                                          # kind -> its next occurrence
 for e in UPCOMING:
-    NEXT.setdefault(e['kind'], e)
+    if not e.get('full'):                                          # a full one stays on the tape and in the feed, but no sheet sells it (JW 2026-12-13)
+        NEXT.setdefault(e['kind'], e)
 for k in ('live', 'buildday', 'intensive'):
     assert k in NEXT, f'events.json has no upcoming {k}: run build/sync-events.py (or the event has no brief yet)'
 # 一个月两场 Live 之后 (decision 2026-09-20), section 02 要能印第二场; 没有第二场时第四格自己消失。
@@ -282,7 +283,7 @@ PRODUCT = {   # kind -> (lockup slug, the product's English name, the lockup's h
     'buildday': ('breakthrough-build-day', 'Build Day', lambda e: f'Breakthrough Build Day {e["edition"].split()[-1]}'),
     'intensive': ('2nd-brain-intensive', '2nd Brain Intensive', lambda e: f'2nd Brain Intensive {e["edition"]}'),
 }
-WA_BUILD_DAY = 'https://wa.me/60167226505?text=Hi%20CT%21%20I%27d%20like%20to%20join%20the%20upcoming%20Build%20Day.'
+WA_BUILD_DAY = 'https://wa.me/60102338641?text=Hi%20CT%21%20I%27d%20like%20to%20join%20the%20upcoming%20Build%20Day.'
 SHEET_COPY = {   # key -> the sheet's stamp, its one line, and its go link (label as printed, href)
     'live': dict(stamp='Free meetup',
                  para='你的生意, 有多少只住在你脑袋里? 来现场, 看 2nd Brain 怎么让 AI 真的帮得上你, 然后当场 build 一颗自己的。',
@@ -304,7 +305,9 @@ SHEET_COPY = {   # key -> the sheet's stamp, its one line, and its go link (labe
 def copy_key(e):
     """Which SHEET_COPY entry an event prints, or None when the site has no words for it (such an event is left out of the feed)."""
     if e['kind'] == 'live':
-        return 'live-weekend' if d(e['start']).weekday() >= 5 else 'live'
+        # The weekend line opens with「同一个月的第二场」, so it only fits a Live that really follows another one in the same month (JW 2026-12-13).
+        second = any(o['kind'] == 'live' and o['start'][:7] == e['start'][:7] and o['start'] < e['start'] for o in EV['upcoming'])
+        return 'live-weekend' if second and d(e['start']).weekday() >= 5 else 'live'
     return e['kind'] if e['kind'] in SHEET_COPY else None
 
 
@@ -451,8 +454,8 @@ ROWS = [
          pics=[('live-grouphoto.jpg', '4/3', 'Breakthrough Live 大合照, 挑高白墙空间里满场笔电', ''),
                ('live-stage.jpg', '3/2', 'Jia Wei 在 Breakthrough Live 前面讲, 两边屏幕, 满场笔电', ''),
                ('live-audience.jpg', '3/2', 'Breakthrough Live 全场举手', '')],
-         para='每个月两场, 免费, 线下。不是讲座, 是一起动手: 先看 Jia Wei 现场跑自己的 2nd Brain, 再全场打开笔电, 一起 build 你自己的。走的时候, 你电脑里已经有一颗。',
-         rec=f'Offline · {venue(NEXT["live"])} · 每月两场 · 下一场 <b>{zh_date(NEXT["live"])}</b>',
+         para='免费, 线下。不是讲座, 是一起动手: 先看 Jia Wei 现场跑自己的 2nd Brain, 再全场打开笔电, 一起 build 你自己的。走的时候, 你电脑里已经有一颗。',
+         rec=f'Offline · {venue(NEXT["live"])} · 下一场 <b>{zh_date(NEXT["live"])}</b>',
          action=('link', 'https://join.project-breakthrough.com.my/breakthrough-live')),
     dict(id='intensive', slug='2nd-brain-intensive', name='2nd Brain Intensive', lw=.84,
          pics=[('2bi-room.jpg', '4/3', '2nd Brain Intensive 课室, 满桌黑 T 恤, Jia Wei 在前面的 Breakthrough 立牌旁', ''),
@@ -469,7 +472,7 @@ ROWS = [
          para='Circle 会员每个月一次的现场。带着生意上一个卡住的地方来, 一整天, 用 AI 亲手 build 一套解决它的系统; 不是上课, 是做出来, 卡住了旁边就有人。',
          rec=f'Offline · {venue(NEXT["buildday"])} · 每月一次 · 下一场 <b>{zh_date(NEXT["buildday"])}</b>',
          # JW 2026-09-06: WhatsApp button instead of the stamp (same link as the sheet in section 02)
-         action=('wa', 'https://wa.me/60167226505?text=Hi%20CT%21%20I%27d%20like%20to%20join%20the%20upcoming%20Build%20Day.')),
+         action=('wa', 'https://wa.me/60102338641?text=Hi%20CT%21%20I%27d%20like%20to%20join%20the%20upcoming%20Build%20Day.')),
     # Circle: a tall cluster (one portrait photo, the SKOOL sticker, one blank card), so it does not read as Build Day's wide cluster again
     dict(id='circle', hidden=True,  # JW 2026-09-06: hidden until it has photos
          slug='breakthrough-circle', name='Breakthrough Circle', lw=1,
@@ -1085,9 +1088,11 @@ for f, i in zip(ON, BY_DATE):
 # The sheets are the next of each kind (plus the month's second Live), so the feed opens with one. Since 2BI runs twice a month
 # (from November 2026) a kind's second occurrence can fall between the sheets without a sheet of its own; that, and only that,
 # may sit among them: an event among the sheets with no earlier sheet of its kind would be a product section 02 leaves out.
+# A full one (`full` in events.json) may sit there too: it has no seats left, so its kind's sheet is the next one with seats.
+FULL = {e['id'] for e in UPCOMING if e.get('full')}
 LAST = FEED['events'].index(ON[-1])
 for f in FEED['events'][:LAST]:
-    assert f['onSheet'] or any(s['kind'] == f['kind'] and s['start'] < f['start'] for s, _ in SHEETS), (
+    assert f['onSheet'] or f['id'] in FULL or any(s['kind'] == f['kind'] and s['start'] < f['start'] for s, _ in SHEETS), (
         f'{f["id"]} falls among the sheets but no earlier sheet shows its kind: decide the sheet rule (build/README.md, the feed section)')
 assert all(f['logo'].startswith('https://') for f in FEED['events']), 'feed logos are absolute https links'
 assert len({f['id'] for f in FEED['events']}) == len(FEED['events']), 'feed ids are unique'
