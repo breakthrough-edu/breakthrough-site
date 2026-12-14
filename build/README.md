@@ -27,7 +27,7 @@ python3 build/build.py
 - **Live 与 Build Day 加照片**: 加进那个 collection 的 `photos`, 每张带 `cap` (是哪一场)。页上的场次范围 (Vol 01 to 04) 是从 `events.json` 数出来的, 办过几场就写到几场, 不手打; 照片标的场次要是已经办过的, 否则 build 会停下来说。
 - **有短片**: 档放 `assets/film/<名字>.mp4` 与同名 `.jpg` 封面, 在那笔记录写 `"film": {"file": "<名字>", "duration": "0:45"}`。短片直接放站上, 压到几 MB (H.264 + AAC, `-movflags +faststart`), 不经 YouTube。
 - **Roundtable 加一集**: 那一集在 YouTube 发了之后, 封面放 `assets/rt/<来宾名字>.jpg` (1280x720), 在 `roundtable.episodes` 加一笔 (YouTube 上的集数、来宾、封面档名、影片 id)。集数只照 YouTube 的编号, 对集数只认来宾名字。还没发的集数不放。
-- **照片谁选**: 每一张都是站主自己在挑图页点选的, 不自动选。照名单从原档压图, `orig` 记着原档在 Drive 资产库 (`~/Documents/Breakthrough-Assets/`) 里的位置。
+- **照片谁选**: 每一张都要站主点头。2026-12-15 起先由 Claude 挑好给站主看, 点头才上; 在那之前是站主自己在挑图页点选。照名单从原档压图, `orig` 记着原档在 Drive 资产库 (`~/Documents/Breakthrough-Assets/`) 里的位置。
 - **照片的 alt**: build 自己写 (哪一场 + 现场 / 合照)。不要把照片索引里描述人的句子搬进页面。
 - **分享预览**: 每张子页有自己的标题、描述 (卡上那句短文案) 与分享图。分享图在 `assets/og/<key>.jpg`, 第一次 build 时从那页的主图裁成 1200x630; 裁的位置不对就在那笔记录加 `og_focus` (0 是贴上缘, 1 是贴下缘), 删掉那张 og 图再跑 build。
 - **改字**: 这几页的文案是站主逐段过的, 先改 vault 的 SOT, 再改 `records.json`。
@@ -47,10 +47,11 @@ python3 build/build.py
 几时做、谁交照片、谁挑, 住 vault 的 Event Prep 流程图「活动之后: 照片上官网」那节; 这里只讲工具 `build/event-photos.py`。前提: 那一场的照片已经在资产库 `<brand>/<YYYY-MM-event>/photos/`, 而且做过照片索引 (`_index.tsv`)。
 
 ```
-# 1. 出挑图页 (那一场的全部照片, 一张都不先筛; 页面夹与它的 manifest 放资产库 Breakthrough-EDU/website/event-photos/<YYYY-MM-event>/)
+# 1. 出 manifest 与挑图页 (那一场的全部照片; 平常只用 manifest, 站主要自己翻全部时才把挑图页发出去; 页面夹与它的 manifest 放资产库 Breakthrough-EDU/website/event-photos/<YYYY-MM-event>/)
 python3 build/event-photos.py pick build-day <photos 夹> --name "Build Day 05 挑图" --title "Build Day No. 05 · 2026-11-14" --cap "No. 05" --want 6 --out <夹>/picker
 #    写出 <夹>/picker/ (index.html · app.js · data.js · img/<id>.jpg) 与旁边的 <夹>/picker.manifest.json
-#    整个 picker/ 发成一个 artifact (见下), 站主点选; 选择存在 artifact 的 db, picks/<target> 的 ids
+#    平常: 照 vault 的规矩挑好, 拼成一张有号码的图给站主看, 点头的那几张就是 ids
+#    站主要自己翻: 整个 picker/ 发成一个 artifact (见下), 站主点选; 选择存在 artifact 的 db, picks/<target> 的 ids
 # 2. 照站主的名单压图进 repo, 写进 records.json
 python3 build/event-photos.py add <夹>/picker.manifest.json --ids <逗号分隔>
 #    2BI 新的一届第一次 add 要带: --like 2bi-cohort-02 --edition "Cohort 03" --start 2026-10-24 --end 2026-10-25 (--lead 指主图, 默认第一张)
@@ -61,7 +62,7 @@ python3 build/event-photos.py add <夹>/picker.manifest.json --ids <逗号分隔
 - 一个 `photos/` 底下分了几个夹 (例: Vol05 的 `camera/` 与 `phone/`), 全部列在 `pick` 后面, 挑图页会按夹分组。
 - **挑图页怎么发**: 用 claude-artifacts 的 `publish_files`, `picker/` 里每个档各一行, `as` 就是它在夹里的路径 (`index.html` · `app.js` · `data.js` · `img/<id>.jpg`), `path` 是本机绝对路径; 发完 `declare_capabilities` 给 `{db:{}, user:{}}`。一次最多 256 个档、合计 64 MiB: 照片超过 253 张时, 第一次先发 `index.html`、两个 `.js` 和前面一批照片, 其余用同一个 slug 再发 (`patch`, 只加档)。发完先在站主自己的 Chrome 打开, 看到照片了才把链接递给他。
 - ⛔ 别再发成单一 HTML (照片全部 base64 内嵌在页里): 2026-11-10 Live 06 那样发, 程序不跑, 页面停在「读取中」一张照片都没有。`pick` 从那天之后就写成上面那个夹 (`--out` 给 `.html` 结尾也照样写夹, 结尾的 `.html` 会被去掉)。页面的程序住 `build/picker.app.js`, 版面住 `build/picker.tpl.html`。
-- 站主点完就推, 不再先给他看 (点选就是批准); 只有特别活动有新文案时例外。`add` 不覆盖任何已有的档, 同一张原档不会上两次。
+- 站主点头 (或自己在挑图页点完) 才推, 推之前不用再给他看排好的页; 特别活动有新文案时, 字也要先给他看。`add` 不覆盖任何已有的档, 同一张原档不会上两次。
 
 ## 个人名片页 `/jiawei/` (2026-12-04 起)
 
