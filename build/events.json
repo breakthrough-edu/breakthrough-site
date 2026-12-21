@@ -250,6 +250,159 @@
    "end": "2027-02-28",
    "time": "",
    "link": "https://join.project-breakthrough.com.my/2nd-brain-intensive"
+  },
+  {
+   "id": "vol12",
+   "kind": "live",
+   "edition": "Vol 12",
+   "start": "2027-03-03",
+   "end": "2027-03-03",
+   "time": "8:00 PM",
+   "link": "https://join.project-breakthrough.com.my/breakthrough-live"
+  },
+  {
+   "id": "2bi-cohort-10",
+   "kind": "intensive",
+   "edition": "Cohort 10",
+   "start": "2027-03-13",
+   "end": "2027-03-14",
+   "time": "",
+   "link": "https://join.project-breakthrough.com.my/2nd-brain-intensive"
+  },
+  {
+   "id": "vol13",
+   "kind": "live",
+   "edition": "Vol 13",
+   "start": "2027-03-17",
+   "end": "2027-03-17",
+   "time": "8:00 PM",
+   "link": "https://join.project-breakthrough.com.my/breakthrough-live"
+  },
+  {
+   "id": "build-day-09",
+   "kind": "buildday",
+   "edition": "No. 09",
+   "start": "2027-03-20",
+   "end": "2027-03-20",
+   "time": "10AM to 7PM",
+   "link": "https://wa.me/60102338641?text=Hi%20CT%21%20I%27d%20like%20to%20join%20the%20upcoming%20Build%20Day."
+  },
+  {
+   "id": "2bi-cohort-11",
+   "kind": "intensive",
+   "edition": "Cohort 11",
+   "start": "2027-03-27",
+   "end": "2027-03-28",
+   "time": "",
+   "link": "https://join.project-breakthrough.com.my/2nd-brain-intensive"
+  },
+  {
+   "id": "vol14",
+   "kind": "live",
+   "edition": "Vol 14",
+   "start": "2027-03-31",
+   "end": "2027-03-31",
+   "time": "8:00 PM",
+   "link": "https://join.project-breakthrough.com.my/breakthrough-live"
+  },
+  {
+   "id": "2bi-cohort-12",
+   "kind": "intensive",
+   "edition": "Cohort 12",
+   "start": "2027-04-10",
+   "end": "2027-04-11",
+   "time": "",
+   "link": "https://join.project-breakthrough.com.my/2nd-brain-intensive"
+  },
+  {
+   "id": "vol15",
+   "kind": "live",
+   "edition": "Vol 15",
+   "start": "2027-04-14",
+   "end": "2027-04-14",
+   "time": "8:00 PM",
+   "link": "https://join.project-breakthrough.com.my/breakthrough-live"
+  },
+  {
+   "id": "build-day-10",
+   "kind": "buildday",
+   "edition": "No. 10",
+   "start": "2027-04-17",
+   "end": "2027-04-17",
+   "time": "10AM to 7PM",
+   "link": "https://wa.me/60102338641?text=Hi%20CT%21%20I%27d%20like%20to%20join%20the%20upcoming%20Build%20Day."
+  },
+  {
+   "id": "2bi-cohort-13",
+   "kind": "intensive",
+   "edition": "Cohort 13",
+   "start": "2027-04-24",
+   "end": "2027-04-25",
+   "time": "",
+   "link": "https://join.project-breakthrough.com.my/2nd-brain-intensive"
+  },
+  {
+   "id": "vol16",
+   "kind": "live",
+   "edition": "Vol 16",
+   "start": "2027-04-28",
+   "end": "2027-04-28",
+   "time": "8:00 PM",
+   "link": "https://join.project-breakthrough.com.my/breakthrough-live"
+  },
+  {
+   "id": "2bi-cohort-14",
+   "kind": "intensive",
+   "edition": "Cohort 14",
+   "start": "2027-05-08",
+   "end": "2027-05-09",
+   "time": "",
+   "link": "https://join.project-breakthrough.com.my/2nd-brain-intensive"
+  },
+  {
+   "id": "2bi-cohort-15",
+   "kind": "intensive",
+   "edition": "Cohort 15",
+   "start": "2027-05-22",
+   "end": "2027-05-23",
+   "time": "",
+   "link": "https://join.project-breakthrough.com.my/2nd-brain-intensive"
+  },
+  {
+   "id": "2bi-cohort-16",
+   "kind": "intensive",
+   "edition": "Cohort 16",
+   "start": "2027-06-12",
+   "end": "2027-06-13",
+   "time": "",
+   "link": "https://join.project-breakthrough.com.my/2nd-brain-intensive"
+  },
+  {
+   "id": "2bi-cohort-17",
+   "kind": "intensive",
+   "edition": "Cohort 17",
+   "start": "2027-06-26",
+   "end": "2027-06-27",
+   "time": "",
+   "link": "https://join.project-breakthrough.com.my/2nd-brain-intensive"
+  },
+  {
+   "id": "2bi-cohort-18",
+   "kind": "intensive",
+   "edition": "Cohort 18",
+   "start": "2027-07-10",
+   "end": "2027-07-11",
+   "time": "",
+   "link": "https://join.project-breakthrough.com.my/2nd-brain-intensive"
+  },
+  {
+   "id": "2bi-cohort-19",
+   "kind": "intensive",
+   "edition": "Cohort 19",
+   "start": "2027-07-24",
+   "end": "2027-07-25",
+   "time": "",
+   "link": "https://join.project-breakthrough.com.my/2nd-brain-intensive"
   }
  ]
 }

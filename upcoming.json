@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-21T05:08:59Z",
+ "generatedAt": "2026-12-21T13:43:11Z",
  "source": "https://project-breakthrough.com.my/",
  "events": [
   {
@@ -166,6 +166,475 @@
    "logo": "https://project-breakthrough.com.my/assets/logos/2nd-brain-intensive-ink.svg",
    "tapeIndex": "0032",
    "onSheet": true
+  },
+  {
+   "id": "vol12",
+   "kind": "live",
+   "product": "Breakthrough Live",
+   "edition": "Vol 12",
+   "editionLabel": "Vol",
+   "editionNumber": "12",
+   "start": "2027-03-03",
+   "end": "2027-03-03",
+   "days": [
+    "3"
+   ],
+   "through": "至",
+   "month": "3月",
+   "weekdays": "WED",
+   "time": "8:00 PM",
+   "dateLine": "3月3日 · WED · 8:00 PM",
+   "stamp": "Free meetup",
+   "paragraph": "你的生意, 有多少只住在你脑袋里? 来现场, 看 2nd Brain 怎么让 AI 真的帮得上你, 然后当场 build 一颗自己的。",
+   "cta": {
+    "label": "RSVP →",
+    "href": "https://join.project-breakthrough.com.my/breakthrough-live"
+   },
+   "logo": "https://project-breakthrough.com.my/assets/logos/breakthrough-live-ink.svg",
+   "tapeIndex": "0033",
+   "onSheet": false
+  },
+  {
+   "id": "2bi-cohort-10",
+   "kind": "intensive",
+   "product": "2nd Brain Intensive",
+   "edition": "Cohort 10",
+   "editionLabel": "Cohort",
+   "editionNumber": "10",
+   "start": "2027-03-13",
+   "end": "2027-03-14",
+   "days": [
+    "13",
+    "14"
+   ],
+   "through": "至",
+   "month": "3月",
+   "weekdays": "SAT + SUN",
+   "time": null,
+   "dateLine": "3月13至14日 · SAT + SUN",
+   "stamp": "Included in Circle",
+   "paragraph": "你怎么做生意的那套东西, 现在只有你脑袋里有。加入 Breakthrough Circle 先上这两天, 我们一起搭起一个认得你、照你的方法替你做事的 2nd Brain, 之后你回去接着 build, 每个月带着手上在做的东西回来 Build Day。",
+   "cta": {
+    "label": "JOIN →",
+    "href": "https://join.project-breakthrough.com.my/2nd-brain-intensive"
+   },
+   "logo": "https://project-breakthrough.com.my/assets/logos/2nd-brain-intensive-ink.svg",
+   "tapeIndex": "0034",
+   "onSheet": false
+  },
+  {
+   "id": "vol13",
+   "kind": "live",
+   "product": "Breakthrough Live",
+   "edition": "Vol 13",
+   "editionLabel": "Vol",
+   "editionNumber": "13",
+   "start": "2027-03-17",
+   "end": "2027-03-17",
+   "days": [
+    "17"
+   ],
+   "through": "至",
+   "month": "3月",
+   "weekdays": "WED",
+   "time": "8:00 PM",
+   "dateLine": "3月17日 · WED · 8:00 PM",
+   "stamp": "Free meetup",
+   "paragraph": "你的生意, 有多少只住在你脑袋里? 来现场, 看 2nd Brain 怎么让 AI 真的帮得上你, 然后当场 build 一颗自己的。",
+   "cta": {
+    "label": "RSVP →",
+    "href": "https://join.project-breakthrough.com.my/breakthrough-live"
+   },
+   "logo": "https://project-breakthrough.com.my/assets/logos/breakthrough-live-ink.svg",
+   "tapeIndex": "0035",
+   "onSheet": false
+  },
+  {
+   "id": "build-day-09",
+   "kind": "buildday",
+   "product": "Build Day",
+   "edition": "No. 09",
+   "editionLabel": "No.",
+   "editionNumber": "09",
+   "start": "2027-03-20",
+   "end": "2027-03-20",
+   "days": [
+    "20"
+   ],
+   "through": "至",
+   "month": "3月",
+   "weekdays": "SAT",
+   "time": "10AM to 7PM",
+   "dateLine": "3月20日 · SAT · 10AM to 7PM",
+   "stamp": "Members only",
+   "paragraph": "带着生意上一个卡住的地方来。一整天, 用 AI 亲手 build 一套解决它的系统; 不是上课, 是做出来。",
+   "cta": {
+    "label": "WHATSAPP US →",
+    "href": "https://wa.me/60102338641?text=Hi%20CT%21%20I%27d%20like%20to%20join%20the%20upcoming%20Build%20Day."
+   },
+   "logo": "https://project-breakthrough.com.my/assets/logos/breakthrough-build-day-ink.svg",
+   "tapeIndex": "0036",
+   "onSheet": false
+  },
+  {
+   "id": "2bi-cohort-11",
+   "kind": "intensive",
+   "product": "2nd Brain Intensive",
+   "edition": "Cohort 11",
+   "editionLabel": "Cohort",
+   "editionNumber": "11",
+   "start": "2027-03-27",
+   "end": "2027-03-28",
+   "days": [
+    "27",
+    "28"
+   ],
+   "through": "至",
+   "month": "3月",
+   "weekdays": "SAT + SUN",
+   "time": null,
+   "dateLine": "3月27至28日 · SAT + SUN",
+   "stamp": "Included in Circle",
+   "paragraph": "你怎么做生意的那套东西, 现在只有你脑袋里有。加入 Breakthrough Circle 先上这两天, 我们一起搭起一个认得你、照你的方法替你做事的 2nd Brain, 之后你回去接着 build, 每个月带着手上在做的东西回来 Build Day。",
+   "cta": {
+    "label": "JOIN →",
+    "href": "https://join.project-breakthrough.com.my/2nd-brain-intensive"
+   },
+   "logo": "https://project-breakthrough.com.my/assets/logos/2nd-brain-intensive-ink.svg",
+   "tapeIndex": "0037",
+   "onSheet": false
+  },
+  {
+   "id": "vol14",
+   "kind": "live",
+   "product": "Breakthrough Live",
+   "edition": "Vol 14",
+   "editionLabel": "Vol",
+   "editionNumber": "14",
+   "start": "2027-03-31",
+   "end": "2027-03-31",
+   "days": [
+    "31"
+   ],
+   "through": "至",
+   "month": "3月",
+   "weekdays": "WED",
+   "time": "8:00 PM",
+   "dateLine": "3月31日 · WED · 8:00 PM",
+   "stamp": "Free meetup",
+   "paragraph": "你的生意, 有多少只住在你脑袋里? 来现场, 看 2nd Brain 怎么让 AI 真的帮得上你, 然后当场 build 一颗自己的。",
+   "cta": {
+    "label": "RSVP →",
+    "href": "https://join.project-breakthrough.com.my/breakthrough-live"
+   },
+   "logo": "https://project-breakthrough.com.my/assets/logos/breakthrough-live-ink.svg",
+   "tapeIndex": "0038",
+   "onSheet": false
+  },
+  {
+   "id": "2bi-cohort-12",
+   "kind": "intensive",
+   "product": "2nd Brain Intensive",
+   "edition": "Cohort 12",
+   "editionLabel": "Cohort",
+   "editionNumber": "12",
+   "start": "2027-04-10",
+   "end": "2027-04-11",
+   "days": [
+    "10",
+    "11"
+   ],
+   "through": "至",
+   "month": "4月",
+   "weekdays": "SAT + SUN",
+   "time": null,
+   "dateLine": "4月10至11日 · SAT + SUN",
+   "stamp": "Included in Circle",
+   "paragraph": "你怎么做生意的那套东西, 现在只有你脑袋里有。加入 Breakthrough Circle 先上这两天, 我们一起搭起一个认得你、照你的方法替你做事的 2nd Brain, 之后你回去接着 build, 每个月带着手上在做的东西回来 Build Day。",
+   "cta": {
+    "label": "JOIN →",
+    "href": "https://join.project-breakthrough.com.my/2nd-brain-intensive"
+   },
+   "logo": "https://project-breakthrough.com.my/assets/logos/2nd-brain-intensive-ink.svg",
+   "tapeIndex": "0039",
+   "onSheet": false
+  },
+  {
+   "id": "vol15",
+   "kind": "live",
+   "product": "Breakthrough Live",
+   "edition": "Vol 15",
+   "editionLabel": "Vol",
+   "editionNumber": "15",
+   "start": "2027-04-14",
+   "end": "2027-04-14",
+   "days": [
+    "14"
+   ],
+   "through": "至",
+   "month": "4月",
+   "weekdays": "WED",
+   "time": "8:00 PM",
+   "dateLine": "4月14日 · WED · 8:00 PM",
+   "stamp": "Free meetup",
+   "paragraph": "你的生意, 有多少只住在你脑袋里? 来现场, 看 2nd Brain 怎么让 AI 真的帮得上你, 然后当场 build 一颗自己的。",
+   "cta": {
+    "label": "RSVP →",
+    "href": "https://join.project-breakthrough.com.my/breakthrough-live"
+   },
+   "logo": "https://project-breakthrough.com.my/assets/logos/breakthrough-live-ink.svg",
+   "tapeIndex": "0040",
+   "onSheet": false
+  },
+  {
+   "id": "build-day-10",
+   "kind": "buildday",
+   "product": "Build Day",
+   "edition": "No. 10",
+   "editionLabel": "No.",
+   "editionNumber": "10",
+   "start": "2027-04-17",
+   "end": "2027-04-17",
+   "days": [
+    "17"
+   ],
+   "through": "至",
+   "month": "4月",
+   "weekdays": "SAT",
+   "time": "10AM to 7PM",
+   "dateLine": "4月17日 · SAT · 10AM to 7PM",
+   "stamp": "Members only",
+   "paragraph": "带着生意上一个卡住的地方来。一整天, 用 AI 亲手 build 一套解决它的系统; 不是上课, 是做出来。",
+   "cta": {
+    "label": "WHATSAPP US →",
+    "href": "https://wa.me/60102338641?text=Hi%20CT%21%20I%27d%20like%20to%20join%20the%20upcoming%20Build%20Day."
+   },
+   "logo": "https://project-breakthrough.com.my/assets/logos/breakthrough-build-day-ink.svg",
+   "tapeIndex": "0041",
+   "onSheet": false
+  },
+  {
+   "id": "2bi-cohort-13",
+   "kind": "intensive",
+   "product": "2nd Brain Intensive",
+   "edition": "Cohort 13",
+   "editionLabel": "Cohort",
+   "editionNumber": "13",
+   "start": "2027-04-24",
+   "end": "2027-04-25",
+   "days": [
+    "24",
+    "25"
+   ],
+   "through": "至",
+   "month": "4月",
+   "weekdays": "SAT + SUN",
+   "time": null,
+   "dateLine": "4月24至25日 · SAT + SUN",
+   "stamp": "Included in Circle",
+   "paragraph": "你怎么做生意的那套东西, 现在只有你脑袋里有。加入 Breakthrough Circle 先上这两天, 我们一起搭起一个认得你、照你的方法替你做事的 2nd Brain, 之后你回去接着 build, 每个月带着手上在做的东西回来 Build Day。",
+   "cta": {
+    "label": "JOIN →",
+    "href": "https://join.project-breakthrough.com.my/2nd-brain-intensive"
+   },
+   "logo": "https://project-breakthrough.com.my/assets/logos/2nd-brain-intensive-ink.svg",
+   "tapeIndex": "0042",
+   "onSheet": false
+  },
+  {
+   "id": "vol16",
+   "kind": "live",
+   "product": "Breakthrough Live",
+   "edition": "Vol 16",
+   "editionLabel": "Vol",
+   "editionNumber": "16",
+   "start": "2027-04-28",
+   "end": "2027-04-28",
+   "days": [
+    "28"
+   ],
+   "through": "至",
+   "month": "4月",
+   "weekdays": "WED",
+   "time": "8:00 PM",
+   "dateLine": "4月28日 · WED · 8:00 PM",
+   "stamp": "Free meetup",
+   "paragraph": "你的生意, 有多少只住在你脑袋里? 来现场, 看 2nd Brain 怎么让 AI 真的帮得上你, 然后当场 build 一颗自己的。",
+   "cta": {
+    "label": "RSVP →",
+    "href": "https://join.project-breakthrough.com.my/breakthrough-live"
+   },
+   "logo": "https://project-breakthrough.com.my/assets/logos/breakthrough-live-ink.svg",
+   "tapeIndex": "0043",
+   "onSheet": false
+  },
+  {
+   "id": "2bi-cohort-14",
+   "kind": "intensive",
+   "product": "2nd Brain Intensive",
+   "edition": "Cohort 14",
+   "editionLabel": "Cohort",
+   "editionNumber": "14",
+   "start": "2027-05-08",
+   "end": "2027-05-09",
+   "days": [
+    "8",
+    "9"
+   ],
+   "through": "至",
+   "month": "5月",
+   "weekdays": "SAT + SUN",
+   "time": null,
+   "dateLine": "5月8至9日 · SAT + SUN",
+   "stamp": "Included in Circle",
+   "paragraph": "你怎么做生意的那套东西, 现在只有你脑袋里有。加入 Breakthrough Circle 先上这两天, 我们一起搭起一个认得你、照你的方法替你做事的 2nd Brain, 之后你回去接着 build, 每个月带着手上在做的东西回来 Build Day。",
+   "cta": {
+    "label": "JOIN →",
+    "href": "https://join.project-breakthrough.com.my/2nd-brain-intensive"
+   },
+   "logo": "https://project-breakthrough.com.my/assets/logos/2nd-brain-intensive-ink.svg",
+   "tapeIndex": "0044",
+   "onSheet": false
+  },
+  {
+   "id": "2bi-cohort-15",
+   "kind": "intensive",
+   "product": "2nd Brain Intensive",
+   "edition": "Cohort 15",
+   "editionLabel": "Cohort",
+   "editionNumber": "15",
+   "start": "2027-05-22",
+   "end": "2027-05-23",
+   "days": [
+    "22",
+    "23"
+   ],
+   "through": "至",
+   "month": "5月",
+   "weekdays": "SAT + SUN",
+   "time": null,
+   "dateLine": "5月22至23日 · SAT + SUN",
+   "stamp": "Included in Circle",
+   "paragraph": "你怎么做生意的那套东西, 现在只有你脑袋里有。加入 Breakthrough Circle 先上这两天, 我们一起搭起一个认得你、照你的方法替你做事的 2nd Brain, 之后你回去接着 build, 每个月带着手上在做的东西回来 Build Day。",
+   "cta": {
+    "label": "JOIN →",
+    "href": "https://join.project-breakthrough.com.my/2nd-brain-intensive"
+   },
+   "logo": "https://project-breakthrough.com.my/assets/logos/2nd-brain-intensive-ink.svg",
+   "tapeIndex": "0045",
+   "onSheet": false
+  },
+  {
+   "id": "2bi-cohort-16",
+   "kind": "intensive",
+   "product": "2nd Brain Intensive",
+   "edition": "Cohort 16",
+   "editionLabel": "Cohort",
+   "editionNumber": "16",
+   "start": "2027-06-12",
+   "end": "2027-06-13",
+   "days": [
+    "12",
+    "13"
+   ],
+   "through": "至",
+   "month": "6月",
+   "weekdays": "SAT + SUN",
+   "time": null,
+   "dateLine": "6月12至13日 · SAT + SUN",
+   "stamp": "Included in Circle",
+   "paragraph": "你怎么做生意的那套东西, 现在只有你脑袋里有。加入 Breakthrough Circle 先上这两天, 我们一起搭起一个认得你、照你的方法替你做事的 2nd Brain, 之后你回去接着 build, 每个月带着手上在做的东西回来 Build Day。",
+   "cta": {
+    "label": "JOIN →",
+    "href": "https://join.project-breakthrough.com.my/2nd-brain-intensive"
+   },
+   "logo": "https://project-breakthrough.com.my/assets/logos/2nd-brain-intensive-ink.svg",
+   "tapeIndex": "0046",
+   "onSheet": false
+  },
+  {
+   "id": "2bi-cohort-17",
+   "kind": "intensive",
+   "product": "2nd Brain Intensive",
+   "edition": "Cohort 17",
+   "editionLabel": "Cohort",
+   "editionNumber": "17",
+   "start": "2027-06-26",
+   "end": "2027-06-27",
+   "days": [
+    "26",
+    "27"
+   ],
+   "through": "至",
+   "month": "6月",
+   "weekdays": "SAT + SUN",
+   "time": null,
+   "dateLine": "6月26至27日 · SAT + SUN",
+   "stamp": "Included in Circle",
+   "paragraph": "你怎么做生意的那套东西, 现在只有你脑袋里有。加入 Breakthrough Circle 先上这两天, 我们一起搭起一个认得你、照你的方法替你做事的 2nd Brain, 之后你回去接着 build, 每个月带着手上在做的东西回来 Build Day。",
+   "cta": {
+    "label": "JOIN →",
+    "href": "https://join.project-breakthrough.com.my/2nd-brain-intensive"
+   },
+   "logo": "https://project-breakthrough.com.my/assets/logos/2nd-brain-intensive-ink.svg",
+   "tapeIndex": "0047",
+   "onSheet": false
+  },
+  {
+   "id": "2bi-cohort-18",
+   "kind": "intensive",
+   "product": "2nd Brain Intensive",
+   "edition": "Cohort 18",
+   "editionLabel": "Cohort",
+   "editionNumber": "18",
+   "start": "2027-07-10",
+   "end": "2027-07-11",
+   "days": [
+    "10",
+    "11"
+   ],
+   "through": "至",
+   "month": "7月",
+   "weekdays": "SAT + SUN",
+   "time": null,
+   "dateLine": "7月10至11日 · SAT + SUN",
+   "stamp": "Included in Circle",
+   "paragraph": "你怎么做生意的那套东西, 现在只有你脑袋里有。加入 Breakthrough Circle 先上这两天, 我们一起搭起一个认得你、照你的方法替你做事的 2nd Brain, 之后你回去接着 build, 每个月带着手上在做的东西回来 Build Day。",
+   "cta": {
+    "label": "JOIN →",
+    "href": "https://join.project-breakthrough.com.my/2nd-brain-intensive"
+   },
+   "logo": "https://project-breakthrough.com.my/assets/logos/2nd-brain-intensive-ink.svg",
+   "tapeIndex": "0048",
+   "onSheet": false
+  },
+  {
+   "id": "2bi-cohort-19",
+   "kind": "intensive",
+   "product": "2nd Brain Intensive",
+   "edition": "Cohort 19",
+   "editionLabel": "Cohort",
+   "editionNumber": "19",
+   "start": "2027-07-24",
+   "end": "2027-07-25",
+   "days": [
+    "24",
+    "25"
+   ],
+   "through": "至",
+   "month": "7月",
+   "weekdays": "SAT + SUN",
+   "time": null,
+   "dateLine": "7月24至25日 · SAT + SUN",
+   "stamp": "Included in Circle",
+   "paragraph": "你怎么做生意的那套东西, 现在只有你脑袋里有。加入 Breakthrough Circle 先上这两天, 我们一起搭起一个认得你、照你的方法替你做事的 2nd Brain, 之后你回去接着 build, 每个月带着手上在做的东西回来 Build Day。",
+   "cta": {
+    "label": "JOIN →",
+    "href": "https://join.project-breakthrough.com.my/2nd-brain-intensive"
+   },
+   "logo": "https://project-breakthrough.com.my/assets/logos/2nd-brain-intensive-ink.svg",
+   "tapeIndex": "0049",
+   "onSheet": false
   }
  ]
 }
