@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-21T03:01:44Z",
+ "generatedAt": "2026-12-21T05:08:59Z",
  "source": "https://project-breakthrough.com.my/",
  "events": [
   {
@@ -45,8 +45,8 @@
    "through": "至",
    "month": "1月",
    "weekdays": "SUN",
-   "time": "10AM to 7PM",
-   "dateLine": "1月10日 · SUN · 10AM to 7PM",
+   "time": "10AM to 6PM",
+   "dateLine": "1月10日 · SUN · 10AM to 6PM",
    "stamp": "Members only",
    "paragraph": "带着生意上一个卡住的地方来。一整天, 用 AI 亲手 build 一套解决它的系统; 不是上课, 是做出来。",
    "cta": {
