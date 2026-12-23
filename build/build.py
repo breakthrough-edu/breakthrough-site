@@ -204,7 +204,12 @@ AT_KALOZ = set()   # none today: Cohort 03 moved too (JW 2026-10-20)
 assert AT_KALOZ <= {e['id'] for e in EV['upcoming']}, f'AT_KALOZ names an event events.json does not have: {AT_KALOZ}'
 
 
+# 2BI has no fixed venue from the January 2027 cohort on (JW 2026-12-23). When one is fixed, drop the 'intensive' line below.
+VENUE_2BI_OPEN = '雪隆一带，地点开课前通知'
+
+
 def venue(e):
+    if e['kind'] == 'intensive': return VENUE_2BI_OPEN
     return KALOZ if e['id'] in AT_KALOZ else VENUE
 
 
